@@ -1,0 +1,38 @@
+﻿
+> vocalis-pro@0.1.0 build
+> next build
+
+   Ôû▓ Next.js 14.1.0
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ Ô£ô Compiled successfully
+   Linting and checking validity of types ...
+node.exe : Failed to compile.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo .
+..
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Failed to compile.:String)  
+   [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+./src/app/call/page.tsx:6:42
+Type error: Module '"lucide-react"' has no exported member 'Keypad'.
+
+[0m [90m 4 |[39m [36mimport[39m { useSearchParams[33m,[39m useRout
+er } [36mfrom[39m [32m'next/navigation'[39m[33m;[39m[0m
+[0m [90m 5 |[39m [36mimport[39m { useWebRTC } [36mfrom[39m [32m'@
+/hooks/useWebRTC'[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m { [33mMic[39m[
+33m,[39m [33mMicOff[39m[33m,[39m [33mPhoneOff[39m[33m,[39m [33m
+Volume2[39m[33m,[39m [33mKeypad[39m } [36mfrom[39m [32m'lucide-re
+act'[39m[33m;[39m[0m
+[0m [90m   |[39m                                          [31m[1m^[
+22m[39m[0m
+[0m [90m 7 |[39m [36mimport[39m { [33mUSERS[39m } [36mfrom[39m 
+[32m'@/lib/constants'[39m[33m;[39m[0m
+[0m [90m 8 |[39m[0m
+[0m [90m 9 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m
+ [33mCallPage[39m() {[0m

@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+.bg-sonic-gradient {
+  background: linear-gradient(180deg, #1e293b 0%, #081425 100%);
+}
+.voice-wave {
+  box-shadow: 0 0 0 0 rgba(74, 225, 118, 0.4);
+  animation: pulse-wave 2s infinite ease-out;
+}
+@keyframes pulse-wave {
+  0% { box-shadow: 0 0 0 0 rgba(74, 225, 118, 0.4); }
+  70% { box-shadow: 0 0 0 30px rgba(74, 225, 118, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(74, 225, 118, 0); }
+}
+body {
+  min-height: max(884px, 100dvh);
+}
